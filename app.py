@@ -162,7 +162,6 @@ def generate_secure_password(length: int, use_upper: bool, use_digits: bool, use
 st.set_page_config(page_title="Password Entropy & Risk Analyzer", layout="centered")
 
 st.title("Smart Password Strength Analyzer & Breach Risk Estimator")
-st.caption("B.Sc. III (Semester V) Computer Science Research Project | Course Code: 112293")
 
 st.sidebar.header("Mathematical Model")
 st.sidebar.latex(r"H = L \times \log_2(N)")
